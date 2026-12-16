@@ -1,0 +1,38 @@
+# Python / virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Datasets, user audio, and model checkpoints (not tracked in git)
+data/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.wav
+*.flac
+*.mp3
+
+# Temporary demo recording artifacts
+demo_snapshots/
+demo_frames_tmp/
+demo_audio_events.json
+real_term_entry.sh
+*.tmp.wav
+*.v.mp4
+*.a.m4a
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/
+*.swp
